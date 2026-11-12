@@ -4,11 +4,11 @@ This package validation is **static/offline**. It does not claim that all traini
 
 | Check | Result |
 |---|---|
-| ZIP extraction / path traversal checks | Passed |
+| ZIP extraction/path traversal checks | Passed |
 | `DistilBERT_Colab_Fixed_2026.py` Python AST parse | Passed |
 | `DistilBERT_Colab_Fixed_2026.ipynb` JSON structure | Passed |
 | Notebook Python code cells AST parse | Passed |
-| `DPO_SFT.py` Python syntax | **Failed (original source; line 44)** |
+| `DPO_SFT.py` Python syntax | Passed |
 | Wiki cross-links, Mermaid block count and ZIP integrity | Checked by package validator |
 | Actual DistilBERT model download and training | Not tested |
 | Actual Phi-2 SFT / DPO / ORPO execution | Not tested / unfinished |
