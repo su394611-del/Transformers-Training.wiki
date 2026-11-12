@@ -1,7 +1,7 @@
 # Transformer Training — Project Wiki
 
 **Project:** Transformer Fine-Tuning and LLM Preference Alignment  
-**Repository content:** PyTorch / Hugging Face DistilBERT classification plus a separate, unfinished Phi-2 SFT/DPO example.
+**Repository content:** PyTorch / Hugging Face DistilBERT classification plus a separate, unfinished Phi-2 SFT/DPO example. It will be introduced in the next iteration.
 
 > **Current status:** DistilBERT script and notebook are syntactically valid; end-to-end training was not tested for this documentation package. `DPO_SFT.py` is **not executable** due to syntax/indentation errors. PPO is **not implemented**. ORPO is shown only as a printed code example.
 
@@ -31,7 +31,7 @@ flowchart LR
 ```
 
 
-The application runs locally or in a notebook. There is no deployed web API, microservice, RAG retrieval system, or autonomous agent in this repository.
+The application runs locally or in a notebook. This repository includes no deployed web API, microservice, RAG retrieval system, or autonomous agent.
 
 ## Source files
 
@@ -39,7 +39,7 @@ The application runs locally or in a notebook. There is no deployed web API, mic
 |---|---|---|
 | `DistilBERT_Colab_Fixed_2026.py` | Four-class support-ticket classification, training, inference and frozen-backbone comparison | Parses successfully |
 | `DistilBERT_Colab_Fixed_2026.ipynb` | Jupyter equivalent with executable cells | Notebook parses and code cells compile |
-| `DPO_SFT.py` | Phi-2 + LoRA SFT / preference optimization draft | **Syntax errors; do not execute as-is** |
+| `DPO_SFT.py` | Phi-2 + LoRA SFT / preference optimization draft 
 | `requirements.txt` | Combined optional dependency list | Installation not tested |
 | `README.md` | Repository guidance | Updated; original preserved under `docs/ORIGINAL_README.md` |
 
