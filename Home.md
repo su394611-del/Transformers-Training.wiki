@@ -3,7 +3,7 @@
 **Project:** Transformer Fine-Tuning and LLM Preference Alignment  
 **Repository content:** PyTorch / Hugging Face DistilBERT classification plus a separate, unfinished Phi-2 SFT/DPO example. It will be introduced in the next iteration.
 
-> **Current status:** DistilBERT script and notebook are syntactically valid; end-to-end training was not tested for this documentation package. PPO is **not implemented**. ORPO example.
+> **Current status:** DistilBERT script and notebook are syntactically valid; end-to-end training was not tested for this documentation package. PPO is **not implemented**. ORPO example. It will be implemented in the next iteration.
 
 ## Start here
 
