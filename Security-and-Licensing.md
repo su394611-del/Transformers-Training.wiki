@@ -25,9 +25,8 @@ flowchart LR
 - The repository has **no server endpoint** and therefore no runtime API authentication boundary to document.
 - Pretrained weights and Python dependencies are obtained from external sources; pin versions and review trusted origins in reproducible work.
 - Do not commit access tokens, personal support tickets, full model checkpoints, local caches, or private datasets.
-- The source uses `trust_remote_code=True` in the **unfinished** Phi-2 draft. Review third-party code execution risks before running it; prefer disabling this where supported.
+- The source uses `trust_remote_code=True` in the **unfinished** Phi-2 draft. Review third-party code execution risks before running it; prefer turning this off where supported.
 - Check all upstream model/dataset terms before redistribution.
 
 ## Licensing
-
-No project license was included in the uploaded archive. Do not assume open-source reuse rights solely because a repository is public. The project owner should choose a license only after reviewing ownership and upstream license constraints.
+This project is licensed under the Apache License, Version 2.0.© 2026 Sudhanshu Shukla · Licensed under the Apache License, Version 2.0
