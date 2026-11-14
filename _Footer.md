@@ -1,1 +1,1 @@
-Transformer Training Wiki · Implementation status: DistilBERT source available; Phi-2 SFT/DPO remains unfinished. See [[Known-Issues]].
+Transformer Training Wiki · Implementation status: DistilBERT source available.This project is licensed under the Apache License, Version 2.0.© 2026 Sudhanshu Shukla · Licensed under the Apache License, Version 2.0
