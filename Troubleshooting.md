@@ -6,14 +6,6 @@
 
 **A training memory error** — Reduce per-device batch size and sequence length, or use a larger device. The tiny 30-row dataset is not a meaningful throughput benchmark.
 
-**`DPO_SFT.py` raises `SyntaxError`** — Expected for the original attachment. See [[Known-Issues]]; do not treat it as a validated runnable script.
+**Phi-2 dependencies** — Use the `requirements.txt` environment with CUDA-enabled PyTorch. Run `python DPO_SFT.py --validate-data` for a local data check.
 
-**`publish-wiki.ps1` blocked as unsigned** — Use the provided `scripts/publish-wiki.cmd`, which invokes PowerShell with a process-only execution policy override. Review the script before running.
-
-**`scripts/publish-wiki.cmd` not found** — Change directory into the extracted project root (the folder containing both `scripts/` and `wiki/`).
-
-**Wiki clone failed** — Enable Wiki under repository settings and save an initial Home page before running the publisher. Ensure Git credentials have write access.
-
-**Git says not a repository in extracted ZIP** — Normal; the publisher clones the Wiki itself. The extracted package has no `.git` directory.
-
-**`PUBLISH` is not accepted** — Type the exact uppercase confirmation token when prompted. Dry-run never pushes changes.
+**Wiki clone failed** — Confirm that the Wiki is enabled and has a Home page. Check that your Git credential can access the separate `Transformers-Training.wiki.git` repository.

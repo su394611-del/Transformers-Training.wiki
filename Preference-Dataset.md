@@ -1,6 +1,6 @@
 # Preference Dataset Design
 
-The draft `DPO_SFT.py` defines five intended comparison records, each containing three keys: `prompt`, `chosen`, and `rejected`. Since the source cannot be parsed, these are documented from inspection, not loaded or validated during execution.
+`DPO_SFT.py` defines five preference pairs. Each pair has `prompt`, `chosen`, and `rejected` fields. `python DPO_SFT.py --validate-data` checks the records without loading a model.
 
 
 ```mermaid

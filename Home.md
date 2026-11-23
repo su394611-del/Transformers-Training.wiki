@@ -1,7 +1,7 @@
 # Transformer Training — Project Wiki
 
 **Project:** Transformer Fine-Tuning and LLM Preference Alignment  
-**Repository content:** PyTorch / Hugging Face DistilBERT classification plus a separate, unfinished Phi-2 SFT/DPO example. It will be introduced in the next iteration.
+**Repository content:** PyTorch / Hugging Face DistilBERT classification plus a separate Phi-2 SFT/DPO example with an offline data check.
 
 > **Current status:** DistilBERT script and notebook are syntactically valid; end-to-end training was not tested for this documentation package. PPO is **not implemented**. ORPO example. It will be implemented in the next iteration.
 
@@ -11,7 +11,7 @@
 - [[System-Architecture]] — implemented HLD vs proposed preference-training workflow
 - [[Low-Level-Design]] — functions, dependencies, and control flow
 - [[DistilBERT-Workflow]] and [[Model-Internals]] — actual classification pipeline
-- [[Phi2-SFT-DPO-Design]] — non-executable design-stage alignment example
+- [[Phi2-SFT-DPO-Design]] — alignment workflow and offline data check
 - [[Known-Issues]] and [[Validation-Report]] — limitations and tested claims
 
 ## At a glance
@@ -26,7 +26,7 @@ flowchart LR
     HF[(Hugging Face Model Hub)] -->|download tokenizer and pretrained weights| Pipeline
     Pipeline --> Models[(Local Model Checkpoints)]
     Pipeline --> Metrics[(Validation Reports / Logs)]
-    Dev -.-> Draft[Phi-2 SFT / DPO Draft: not runnable]
+    Dev -.-> Draft[Phi-2 SFT / DPO example]
     Draft -.-> HF
 ```
 
@@ -39,8 +39,8 @@ The application runs locally or in a notebook. This repository includes no deplo
 |---|---|---|
 | `DistilBERT_Colab_Fixed_2026.py` | Four-class support-ticket classification, training, inference and frozen-backbone comparison | Parses successfully |
 | `DistilBERT_Colab_Fixed_2026.ipynb` | Jupyter equivalent with executable cells | Notebook parses and code cells compile |
-| `DPO_SFT.py` | Phi-2 + LoRA SFT / preference optimization draft 
+| `DPO_SFT.py` | Phi-2 LoRA SFT and DPO | Offline data check passed |
 | `requirements.txt` | Combined optional dependency list | Installation not tested |
-| `README.md` | Repository guidance | Updated; original preserved under `docs/ORIGINAL_README.md` |
+| `README.md` | Repository guidance | Run and validation instructions |
 
 All source code remains in the main GitHub repository; this Wiki lives in a **separate `.wiki.git` repository**.

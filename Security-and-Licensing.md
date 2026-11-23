@@ -25,7 +25,7 @@ flowchart LR
 - The repository has **no server endpoint** and therefore no runtime API authentication boundary to document.
 - Pretrained weights and Python dependencies are obtained from external sources; pin versions and review trusted origins in reproducible work.
 - Do not commit access tokens, personal support tickets, full model checkpoints, local caches, or private datasets.
-- The source uses `trust_remote_code=True` in the **unfinished** Phi-2 draft. Review third-party code execution risks before running it; prefer turning this off where supported.
+- The Phi-2 example loads the model and tokenizer with the installed Transformers classes.
 - Check all upstream model/dataset terms before redistribution.
 
 ## Licensing

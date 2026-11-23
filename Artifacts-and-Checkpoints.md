@@ -21,7 +21,7 @@ flowchart LR
 | `support_classifier/` | Full fine-tuning outputs and checkpoints |
 | `support_classifier/best_model/` | Saved best full model and tokenizer |
 | `support_classifier_frozen/` | Frozen-backbone experiment output directory (configured with `save_strategy='no'`) |
-| `sft_output/`, `sft_model/` | Referenced by unfinished SFT draft, not verified outputs |
-| `dpo_output/`, `dpo_model/` | Referenced by unfinished DPO draft, not verified outputs |
+| `sft_output/`, `sft_model/` | SFT Trainer output and saved LoRA adapter |
+| `dpo_output/`, `dpo_model/` | DPO Trainer output and saved policy adapter |
 
 Model files can be large; keep them out of Git unless a deliberate release and licensing review has taken place. See [[Security-and-Licensing]].

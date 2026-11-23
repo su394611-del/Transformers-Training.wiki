@@ -7,11 +7,10 @@
 - Add a held-out, representative support-ticket dataset with de-identification.
 - Record results across multiple seeds with uncertainty estimates.
 
-## Priority 2 — Repair the Phi-2 design
+## Priority 2 — Verify the Phi-2 training run
 
-- Correct syntax and indentation of `DPO_SFT.py`.
 - Validate tokenizer formatting and LoRA target modules for Phi-2.
-- Migrate SFT/DPO trainer calls to an explicitly tested TRL version.
+- Run both stages end to end with the TRL 0.20 environment.
 - Add tests of DPO reference-policy configuration, save/reload and held-out preference evaluation.
 - Only then report actual model outputs, memory use, and training metrics.
 

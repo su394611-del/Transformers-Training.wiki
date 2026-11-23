@@ -4,20 +4,11 @@
 Transformers-Training/
 ├── DistilBERT_Colab_Fixed_2026.py
 ├── DistilBERT_Colab_Fixed_2026.ipynb
-├── DPO_SFT.py                       # incomplete / not runnable
-├── requirements.txt                 # original dependency list
-├── requirements_distilbert.txt      # lightweight classifier dependencies
-├── README.md                        # publishing README
-├── .gitignore
-├── docs/
-│   ├── ORIGINAL_README.md
-│   └── VALIDATION.md
-├── wiki/                             # pages to publish to .wiki.git
-├── diagrams/                         # editable Mermaid .mmd sources
-└── scripts/
-    ├── publish-wiki.cmd
-    ├── publish-wiki.ps1
-    └── check-package.py
+├── DPO_SFT.py                       # Phi-2 SFT and DPO example
+├── requirements.txt                 # Phi-2 dependencies using TRL 0.20
+├── requirements_distilbert.txt      # classifier dependencies
+├── README.md
+└── docs/                             # GitHub Pages source
 ```
 
-The `wiki/` directory is versioned in the main repository for convenient review; a publishing script copies its `.md` pages into the separate GitHub Wiki repository. Do not upload the entire project ZIP into Wiki pages—Wiki expects Markdown files.
+See the [code repository README](https://github.com/su394611-del/Transformers-Training/blob/main/README.md#editing-the-wiki) for editing the separate Wiki repository.

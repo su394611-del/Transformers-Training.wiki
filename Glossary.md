@@ -14,7 +14,7 @@
 
 **NF4** — NormalFloat 4-bit representation used in some model-quantization training pipelines.
 
-**ORPO** — Odds Ratio Preference Optimization; included only as draft sample text in this project.
+**ORPO** — Odds Ratio Preference Optimization; a preference optimization method. This project demonstrates DPO.
 
 **PPO** — Proximal Policy Optimization; **not implemented in this repository**.
 

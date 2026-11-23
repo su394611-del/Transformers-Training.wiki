@@ -16,7 +16,7 @@ python -m pip install -r requirements_distilbert.txt
 python DistilBERT_Colab_Fixed_2026.py
 ```
 
-`requirements_distilbert.txt` is a streamlined optional install list. The original `requirements.txt` additionally includes TRL/PEFT/bitsandbytes for the unfinished Phi-2 example.
+`requirements_distilbert.txt` is a streamlined optional install list. `requirements.txt` includes TRL 0.20, PEFT and bitsandbytes for the Phi-2 example. Run `python DPO_SFT.py --validate-data` to validate its embedded examples offline.
 
 ### Jupyter / Colab
 

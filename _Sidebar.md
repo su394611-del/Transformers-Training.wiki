@@ -19,7 +19,7 @@
 - [[Frozen-Backbone-Comparison]]
 - [[Artifacts-and-Checkpoints]]
 
-**Experimental alignment draft**
+**Experimental alignment**
 - [[Phi2-SFT-DPO-Design]]
 - [[Preference-Dataset]]
 - [[LoRA-and-Quantization]]
